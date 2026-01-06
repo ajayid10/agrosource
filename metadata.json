@@ -1,0 +1,9 @@
+
+{
+  "name": "AgroSource AI",
+  "description": "Nigeria's 2026 AI-powered agricultural procurement platform connecting FMCGs directly to verified farm clusters. Features AI crop grading, escrow payments, and offline-first sync architecture.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
